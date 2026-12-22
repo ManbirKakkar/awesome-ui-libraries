@@ -67,6 +67,7 @@ A curated list of awesome cross-platform UI component libraries.
 - [Ant Design](https://ant.design/) - Enterprise-class UI design language
 - [Carbon Design System](https://www.carbondesignsystem.com/) - IBM's open source design system
 - [Atlassian Design System](https://atlassian.design/) - Design system for building Atlassian products
+- [Overprint](https://github.com/vincentkoc/overprint) - A design system for data tables, charts and workflow views in HTML, CSS and SolidJS
 
 ## Contributing
 
